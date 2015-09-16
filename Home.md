@@ -9,7 +9,15 @@
   ```
   sudo npm install --save-dev express method-override body-parser
   ```
+* Create directory structure
+* Create my typical .jshintrc, .csslintrc, and .bowerrc files.
 * Create a minimal server.js file.
+  * Have placeholders for the project name.
+  * Make the build directory to a URL
+
+    ```javascript
+   app.use("/ngd3-client", express.static("./build"));
+   ```
   * Include a test service as a sanity check:
 
     ```javascript
@@ -17,3 +25,4 @@
        res.send("OK")
     }); 
     ```
+* Require the project name. 
